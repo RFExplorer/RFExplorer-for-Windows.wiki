@@ -1,11 +1,16 @@
-## Welcome to RF Explorer official wiki
+## Welcome to RF Explorer for Windows official wiki
 
-RF Explorer is a handheld Spectrum Analyzer targeting RF and Wireless enthusiast around the world. More info at http://www.rf-explorer.com .
+RF Explorer is a handheld Spectrum Analyzer targeting RF and Wireless enthusiast around the world. More info at [www.rf-explorer.com](http://www.rf-explorer.com).
 
-This is the main entry point for hackers and advanced users looking for ways to extend RF Explorer or use it in new -creative- ways.
+The full RF Explorer for Windows PC Client and other tools are open source code for the community to extend and adapt to specific needs.
 
-Some library licensing limitations prevent us from opening RF Explorer native firmware as open source, but the PC Client and other tools are full open source code for the community to extend and adapt to specific needs.
+If you want to make public contribution, please contact me at contact(at)rf-explorer(dot)com to become a member of the editor group.
 
-Take a look at the wiki for additional documentation, such as RS232 command interface specification or electric schematics.
+## Cross reference documentation
 
-If you want to make public contribution, please contact me at contact(at)rf-explorer(dot)com to become a member of the wiki editor group.
+Library reference documentation: [link](https://web-aruba.arocholl.com/RFECommunicator/annotated.html)
+
+## Low level UART reference
+
+The .NET library offers a high level, easy to use RFExplorerCommunicator object to interact with your physical RF Explorer device. If you need to extend the library or use additional commands, visit [UART interface specification](https://github.com/RFExplorer/RFExplorer-for-.NET/wiki/RF-Explorer-UART-API-interface-specification)
+
